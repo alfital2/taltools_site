@@ -4,16 +4,16 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>Padoo</title>
         <item>
-            <title>1.5</title>
-            <pubDate>Thu, 03 Dec 2026 00:16:25 +0200</pubDate>
+            <title>1.6</title>
+            <pubDate>Tue, 08 Dec 2026 23:24:02 +0200</pubDate>
             <link>https://taltools.site/padoo/</link>
-            <sparkle:version>47</sparkle:version>
-            <sparkle:shortVersionString>1.5</sparkle:shortVersionString>
+            <sparkle:version>54</sparkle:version>
+            <sparkle:shortVersionString>1.6</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-            <enclosure url="https://taltools.site/padoo/PadooMac-1.5-47.dmg" length="6267961" type="application/octet-stream" sparkle:edSignature="rGpNzpFO1aj0pyE5n2nZHrTVMsQUQTZwbCZy1jdy/83fFc0jdujts7knTRNvB4EZ/uzGDdmVurts2cmBDyPXAg=="></enclosure>
+            <enclosure url="https://taltools.site/padoo/PadooMac-1.6-54.dmg" length="6337069" type="application/octet-stream" sparkle:edSignature="7fTFrSnPdtVAZp05QbXNEAw+enTqc5vojy4WGKvgE7e3PJ5eM7Xhyrkf4S1CPraE7U9lfch1sbMuub7JYrwfDw=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: 2WLH5QIdEr0ZvmZjJmKYIOf9j/txQuQY6cTmRelRstml+rNbhxNBHleLK1rgSWFV+D4tjTNy5Yy2gyGqQp//DQ==
+edSignature: xTEHH4TlHCqmB4XnkaUkHfhvGmzXWFN1QhLkFXTo0IRB4ow8FvMZG2exEiGuCOFziPzlA38wLcifaH7GUreWCA==
 length: 1056
 -->
