@@ -1,10 +1,24 @@
 // Shared app data used by every design variant.
+import natchoIcon from './assets/icons/natcho.png'
 import flickeyIcon from './assets/icons/flickey.png'
 import tallyIcon from './assets/icons/tally.png'
 import padooIcon from './assets/icons/padoo.png'
 import frameNookIcon from './assets/icons/framenook.png'
 
 export const APPS = [
+  {
+    id: 'natcho',
+    name: 'Natcho',
+    tagline: 'Notch? Nacho problem.',
+    blurb:
+      'Hides your MacBook camera notch behind a perfectly black menu bar, on macOS 13 through macOS 27. Crispy rounded corners optional. Free forever, for everyone.',
+    accent: '#ffb703',
+    emoji: '🌮',
+    icon: natchoIcon,
+    site: '/natcho/',
+    external: false,
+    bullets: ['Free forever, no account', 'Works on macOS 27', 'Optional rounded corners', 'External displays too'],
+  },
   {
     id: 'flickey',
     name: 'FlicKey',

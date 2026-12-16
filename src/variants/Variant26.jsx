@@ -1,7 +1,7 @@
 import { useState, useEffect, useRef } from 'react'
 import { motion, useScroll, useTransform, useSpring } from 'framer-motion'
 import { APPS } from '../apps.js'
-import { FlicKeyDemo, TallyDemo, PadooDemo } from '../demos.jsx'
+import { NatchoDemo, FlicKeyDemo, TallyDemo, PadooDemo } from '../demos.jsx'
 
 // ---------------------------------------------------------------------------
 // Variant 26 - "Daylight Glide"
@@ -32,6 +32,7 @@ const SKY_MID = '#eaf3ff'
 const SKY_WARM = '#fffaf2' // warm light at the horizon
 
 const DEMO_BY_ID = {
+  natcho: NatchoDemo,
   flickey: FlicKeyDemo,
   tally: TallyDemo,
   padoo: PadooDemo,
@@ -278,9 +279,9 @@ function GooglyWordmark({ reduced }) {
   )
 }
 
-// The four apps, drawn as their own silhouettes rather than plain dots, each a
+// The five apps, drawn as their own silhouettes rather than plain dots, each a
 // button that jumps to its scene with a playful name tooltip on hover:
-// FlicKey - keycap · Tally - progress ring · Padoo - a paw pad ·
+// Natcho - tortilla-chip triangle · FlicKey - keycap · Tally - progress ring · Padoo - a paw pad ·
 // FrameNook - a framed landscape.
 function TrioGlyph({ id, name, children }) {
   const go = () => {
@@ -307,7 +308,7 @@ function AppTrio() {
   return (
     <div
       role="group"
-      aria-label="Jump to a tool: FlicKey, Tally, Padoo or FrameNook"
+      aria-label="Jump to a tool: Natcho, FlicKey, Tally, Padoo or FrameNook"
       style={{
         display: 'flex',
         justifyContent: 'center',
@@ -316,6 +317,19 @@ function AppTrio() {
         marginTop: 26,
       }}
     >
+
+      <TrioGlyph id="natcho" name="Notch? Nacho problem.">
+        {/* Natcho - rounded tortilla-chip triangle */}
+        <svg className="dl-trio" width="26" height="26" viewBox="0 0 28 28" aria-hidden>
+          <polygon
+            points="14,5.5 23.5,22 4.5,22"
+            fill="#ffb703"
+            stroke="#ffb703"
+            strokeWidth="3.6"
+            strokeLinejoin="round"
+          />
+        </svg>
+      </TrioGlyph>
 
       <TrioGlyph id="flickey" name="FlicKey">
         {/* FlicKey - a keyboard keycap */}
@@ -1157,7 +1171,7 @@ function CtaScene({ reduced, year }) {
             color: INK,
           }}
         >
-          Four tools.
+          Five tools.
           <br />
           One calmer setup.
         </h2>
@@ -1253,7 +1267,7 @@ function CtaScene({ reduced, year }) {
             }}
           >
             I build small, focused tools that each fix one annoying thing and
-            then get out of the way. Four so far, all designed to work locally
+            then get out of the way. Five so far, all designed to work locally
             and ask for as little as they can.
           </p>
           <div
